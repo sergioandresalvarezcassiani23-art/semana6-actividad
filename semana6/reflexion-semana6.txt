@@ -1,0 +1,10 @@
+¿Por qué es importante que las plataformas tecnológicas puedan recibir reportes o información enviada por los ciudadanos de forma estructurada?
+
+
+- Es clave porque al llegar ordenado como el JSON que usamos con tipo y descripción, el servidor lo procesa al toque de forma automática.
+
+- Si la gente manda un texto desordenado o un audio largo, la computadora no entiende y toca que alguien lea uno por uno, perdiendo full tiempo.
+Al estar estructurado, el sistema sabe de una si el daño es de luz, basura o daños en el barrio, 
+y lo manda directo a los encargados del barrio para arreglarlo.
+
+- Básicamente evita el desorden, hace que la app funcione en tiempo real y que las soluciones en la comunidad se muevan mil veces más rápido.

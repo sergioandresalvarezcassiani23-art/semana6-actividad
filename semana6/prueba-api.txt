@@ -1,0 +1,20 @@
+Explicación de la prueba de la API con la ruta POST 
+
+Para probar la ruta, usamos Thunder Client en el visual
+enviando una petición POST a la URL http://localhost:3000/registro. 
+
+El servidor procesó la información correctamente
+La respuesta esperada y obtenida del servidor fue:
+
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+Esto confirma que el archivo server.js quedó bien configurado
+ 
+Que el puerto está escuchando las peticiones del exterior sin trabarse
+ 
+y que el backend puede leer los datos recibidos mediante 'req.body' 
+para devolver la respuesta exacta en formato JSON.
